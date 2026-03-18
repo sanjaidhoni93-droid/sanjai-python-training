@@ -1,0 +1,26 @@
+#bubble sort
+
+
+arr=[]
+n = len(arr)
+swap_count = 0
+for i in range(5):
+    num= int(input("Enter number:"))
+    arr.append(num)
+for i in range(5):
+    for j in range(0,5-i-1):
+        if arr[j]>arr[j+1]:
+            arr[j],arr[j+1]=arr[j+1],arr[j]
+            swap_count +=1
+print("sorter values:",arr)
+print("Number of swaps:",swap_count)
+
+                 
+#descending order
+for i in range(5):
+    for i in range(0,5-i-1):
+        if arr[j]<arr[j+1]:
+            arr[j],arr[j+1]=arr[j+1],arr[j]
+            swap_count +=1
+print("Descending sorted value:",arr)
+print("Number of swaps:",swap_count)
